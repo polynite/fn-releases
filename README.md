@@ -640,3 +640,8 @@ If you think something is wrong or if you would like to add something, open an i
 | 43.10-CL-60118918 |                |        |            | Wv9Y4jB0Wi4FE_VAhUiC6LTK1qqKkw |
 | 43.11-CL-60803671 |                |        |            | hHmzZhTlqTj-ppLySEqsz0sRVdJNZg |
 
+# Season 44
+| Build version     | Engine version | Net CL | Build date | Manifest                       |
+| ----------------- | -------------- | ------ | ---------- | ------------------------------ |
+| 44.00-CL-61084164 |                |        |            | MeliBCoHoy5ywQlKxUS2C_nDERLsQQ |
+
