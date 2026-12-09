@@ -644,4 +644,5 @@ If you think something is wrong or if you would like to add something, open an i
 | Build version     | Engine version | Net CL | Build date | Manifest                       |
 | ----------------- | -------------- | ------ | ---------- | ------------------------------ |
 | 44.00-CL-61084164 |                |        |            | MeliBCoHoy5ywQlKxUS2C_nDERLsQQ |
+| 44.00-CL-61384392 |                |        |            | fDWZL9qED33ZbHB0HkGus-6axyIWiA |
 
